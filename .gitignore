@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Data
+*.csv
+*.xlsx
+
+# Models
+models/*.joblib
+models/*.pkl
+models/*.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Reports (optional - you may want to commit these)
+# reports/*.csv
+# reports/*.json
+# plots/*.png
